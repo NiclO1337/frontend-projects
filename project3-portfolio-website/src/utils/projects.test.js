@@ -104,6 +104,10 @@ describe("getHostName", () => {
     ["https://frontend-projects-project1-modern-c.vercel.app/", "Vercel"],
     ["https://niclo1337.github.io/pp2-playtime/", "GitHub Pages"],
     ["https://banana-palace-9ad263ab8cf3.herokuapp.com/", "Heroku"],
+    [
+      "https://orbit-h5g8baetb2dta8gq.swedencentral-01.azurewebsites.net/",
+      "Azure",
+    ],
   ])("recognises %s as %s", (url, name) => {
     expect(getHostName(url)).toBe(name);
   });
