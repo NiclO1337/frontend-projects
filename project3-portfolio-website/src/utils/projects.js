@@ -47,6 +47,7 @@ const HOSTS = [
   { domain: "vercel.app", name: "Vercel" },
   { domain: "github.io", name: "GitHub Pages" },
   { domain: "herokuapp.com", name: "Heroku" },
+  { domain: "azurewebsites.net", name: "Azure" },
 ];
 
 /**

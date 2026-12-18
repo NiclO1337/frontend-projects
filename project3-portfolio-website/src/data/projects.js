@@ -5,6 +5,7 @@ import developerPortfolioImg from "../assets/projects/developer-portfolio.webp";
 import dragonsLedgerImg from "../assets/projects/dragons-ledger.webp";
 import dreamAchieverImg from "../assets/projects/dream-achiever.webp";
 import modernCvImg from "../assets/projects/modern-cv.webp";
+import orbitImg from "../assets/projects/orbit.webp";
 import purrfectPawsImg from "../assets/projects/purrfect-paws-predictor.webp";
 import rpsBattleArenaImg from "../assets/projects/rps-battle-arena.webp";
 import strawberryLoversImg from "../assets/projects/strawberry-lovers.webp";
@@ -18,6 +19,43 @@ import weightliftingCalculatorImg from "../assets/projects/weightlifting-calcula
 // part of it that becomes a chip in "Filter by technology", so every name in
 // `filters` must also be in `tech` (a test checks this).
 export const projects = [
+  {
+    slug: "orbit",
+    title: "Orbit",
+    year: 2026,
+    type: "Lexicon – C# final project",
+    featured: false,
+    summary:
+      "Flashcard web app that plans your reviews for you, based on the science of forgetting. Cards travel outwards through six orbits, and you get a daily mission sized to how much you add.",
+    description: [
+      "A flashcard web app that decides when you see each card again. You write a question and its answer, and every right answer sends the card one orbit further out, from the Launch Pad (1 day) to Jupiter (3 months). A wrong answer pulls it back one orbit. A card answered correctly at Jupiter becomes a star in your Constellation. Every day you get a mission sized to how many cards you add, so the workload never piles up.",
+      "Built as my solo final project (3 weeks) of the C# / .NET full-stack course at Lexicon. The scheduling rules are pure C# and covered by 883 xUnit tests. The server checks every answer, and the app is available in English and Swedish, in dark and light mode. Anyone can try it with one click through a demo account. The source code is in a private repository.",
+    ],
+    highlights: [
+      "Scheduler based on a modified Leitner system and the spacing effect",
+      "Daily mission sized to how many cards you add, with no backlog counter",
+      "Try the demo: a filled-in account with one click, no sign-up",
+      "Admin dashboard, and a password reset link that works once",
+      "English and Swedish, dark and light mode, WCAG AA contrast",
+      "883 xUnit tests, a fake clock and OWASP-based security",
+    ],
+    tech: [
+      "C#",
+      ".NET",
+      "ASP.NET Core MVC",
+      "Entity Framework Core",
+      "SQL Server",
+      "Bootstrap",
+      "xUnit",
+      "Azure",
+    ],
+    filters: ["C#", ".NET"],
+    image: orbitImg,
+    imageAlt:
+      "Orbit on a monitor, laptop, tablet and phone, showing the dashboard with today's mission",
+    liveUrl:
+      "https://orbit-h5g8baetb2dta8gq.swedencentral-01.azurewebsites.net/",
+  },
   {
     slug: "campus-eats",
     title: "Campus Eats",
@@ -169,7 +207,7 @@ export const projects = [
     title: "Weightlifting Calculator",
     year: 2025,
     type: "Personal project",
-    featured: false,
+    featured: true,
     summary:
       'Calculates training weights from a 1RM, shows which plates to load, and has a "Free Calc" bar builder. Settings are saved locally and it can be installed as a PWA.',
     description: [
@@ -223,7 +261,7 @@ export const projects = [
     title: "Banana Palace",
     year: 2024,
     type: "Code Institute – PP4",
-    featured: true,
+    featured: false,
     summary:
       "Full-stack Django restaurant site with user accounts, table reservations (create/edit/cancel), menu and discounts. Planned with agile user stories on GitHub Projects.",
     description: [

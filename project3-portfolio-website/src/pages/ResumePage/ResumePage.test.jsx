@@ -29,12 +29,12 @@ describe("ResumePage", () => {
       main.getByRole("heading", { level: 2, name: "Education" }),
     ).toBeInTheDocument();
 
-    // Entries are <h3>s, in the page order: experience first, then education.
+    // Entries are <h3>s, in the page order: education first, then experience.
     const titles = main
       .getAllByRole("heading", { level: 3 })
       .map((heading) => heading.textContent);
     expect(titles).toEqual(
-      [...experience, ...education].map((entry) => entry.title),
+      [...education, ...experience].map((entry) => entry.title),
     );
   });
 });
